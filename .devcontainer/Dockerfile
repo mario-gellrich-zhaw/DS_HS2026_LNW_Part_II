@@ -10,3 +10,7 @@ RUN grep -rl yarnpkg /etc/apt/sources.list.d/ | xargs -r rm -f
 COPY requirements.txt /tmp/requirements.txt
 RUN pip install --no-cache-dir -r /tmp/requirements.txt \
     && rm /tmp/requirements.txt
+
+# Register this Python (the one with all packages) as a named Jupyter kernel.
+# The exam notebooks request it by name, so VS Code selects it automatically.
+RUN python -m ipykernel install --name lnw-python --display-name "Python 3.12 (LNW)"
