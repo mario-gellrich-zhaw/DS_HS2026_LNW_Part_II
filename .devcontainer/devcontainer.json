@@ -1,0 +1,101 @@
+{
+  "name": "Data Science HS2026 LNW Part II",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "16gb"
+  },
+  "build": {
+    "context": "..",
+    "dockerfile": "Dockerfile"
+  },
+  "secrets": {
+    "OPENAI_API_KEY": {
+      "description": "Course API key (provided by the lecturer). Do not print, copy or share it."
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.autopep8",
+        "ms-python.pylint",
+        "ms-toolsai.jupyter",
+        "analytic-signal.preview-pdf",
+        "grapecity.gc-excelviewer",
+        "mechatroner.rainbow-csv",
+        "anthropic.claude-code",
+        "openai.chatgpt",
+        "-github.copilot",
+        "-github.copilot-chat",
+        "-google.geminicodeassist",
+        "-amazonwebservices.amazon-q-vscode",
+        "-continue.continue",
+        "-saoudrizwan.claude-dev",
+        "-rooveterinaryinc.roo-cline",
+        "-kilocode.kilo-code",
+        "-codeium.codeium",
+        "-tabnine.tabnine-vscode",
+        "-sourcegraph.cody-ai",
+        "-supermaven.supermaven",
+        "-codium.codium",
+        "-blackboxapp.blackbox",
+        "-danielsanmedium.dscodegpt",
+        "-visualstudioexptteam.vscodeintellicode",
+        "-mtxr.sqltools",
+        "-ms-ossdata.vscode-pgsql",
+        "-ms-mssql.mssql",
+        "-cweijan.vscode-database-client2",
+        "-dbcode.dbcode",
+        "-ckolkman.vscode-postgres"
+      ],
+      "settings": {
+        "workbench.colorTheme": "Default Dark+",
+        "editor.rulers": [
+          80
+        ],
+        "workbench.iconTheme": "vs-seti",
+        "workbench.editorAssociations": {
+          "README.md": "vscode.markdown.preview.editor"
+        },
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "files.exclude": {
+          "**/__pycache__": true,
+          "**/*.egg-info": true
+        },
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": {
+          "*": false
+        },
+        "editor.inlineSuggest.enabled": false,
+        "extensions.ignoreRecommendations": true,
+        "editor.quickSuggestions": {
+          "other": "off",
+          "comments": "off",
+          "strings": "off"
+        },
+        "editor.wordBasedSuggestions": "off",
+        "editor.snippetSuggestions": "none",
+        "editor.suggestOnTriggerCharacters": false,
+        "editor.tabCompletion": "off",
+        "python.languageServer": "Pylance",
+        "[python]": {
+          "editor.defaultFormatter": "ms-python.autopep8",
+          "editor.quickSuggestions": {
+            "other": "on",
+            "comments": "off",
+            "strings": "off"
+          },
+          "editor.suggestOnTriggerCharacters": true
+        },
+        "jupyter.enableKernelCompletions": false
+      }
+    },
+    "codespaces": {
+      "openFiles": [
+        "README.md"
+      ]
+    }
+  },
+  "postAttachCommand": "bash .devcontainer/remove-blocked-extensions.sh"
+}
