@@ -1,14 +1,33 @@
-# LLM API and tokens
-openai>=1.60
-tiktoken>=0.8
-python-dotenv>=1.0
+# ML2 master course: all exercises (LLM intro, RAG-with-vector, exercise 3, exercise 4) and the exam.
+# Merged with the colleague's list. Latest releases as of 2026-12-02. Requires Python 3.12+.
+# Install: pip install -r master/requirements.txt
 
-# Data and evaluation
-pandas>=2.2
-numpy>=1.26
-scikit-learn>=1.5
-matplotlib>=3.8
+# LLM APIs
+openai==3.61.0
+google-genai==3.6.1
+anthropic==2.15.0
+tiktoken==0.14.0
 
-# Notebooks
-ipykernel>=6.29
-ipywidgets>=8.1
+# RAG / embeddings
+faiss-cpu==1.16.0
+sentence-transformers==6.3.0
+langchain-text-splitters==1.2.0
+pypdf==7.2.0
+PyPDF2==3.0.1
+umap-learn==0.6.0
+
+# Data, evaluation & plotting
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+matplotlib==3.11.2
+networkx==3.7
+
+# Utilities
+python-dotenv==1.2.4
+requests==2.34.2
+
+# Jupyter
+jupyterlab==4.6.6
+ipykernel==7.4.0
+ipywidgets==8.1.9
