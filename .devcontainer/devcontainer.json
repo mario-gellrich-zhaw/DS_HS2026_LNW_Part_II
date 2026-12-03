@@ -8,11 +8,6 @@
     "context": "..",
     "dockerfile": "Dockerfile"
   },
-  "secrets": {
-    "OPENAI_API_KEY": {
-      "description": "Course API key (provided by the lecturer). Do not print, copy or share it."
-    }
-  },
   "customizations": {
     "vscode": {
       "extensions": [
